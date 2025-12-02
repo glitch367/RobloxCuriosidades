@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBLXDatosCuriosos - Tecnología y Videojuegos</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(45deg, #007bff, #ff6b6b);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .ad-banner {
+            text-align: center;
+            margin: 20px 0;
+            background-color: #fff;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .ad-banner img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .ad-banner small {
+            display: block;
+            color: #666;
+            margin-top: 5px;
+        }
+        nav {
+            background-color: #0056b3;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffeb3b;
+        }
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #007bff;
+            border-bottom: 3px solid #ff6b6b;
+            padding-bottom: 10px;
+            font-size: 2em;
+            text-transform: uppercase;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        .curiosidad {
+            background-color: #e9ecef;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #007bff;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .curiosidad img {
+            max-width: 150px;
+            margin-right: 20px;
+            border-radius: 5px;
+        }
+        .curiosidad h3 {
+            margin-top: 0;
+            color: #495057;
+            font-size: 1.5em;
+            text-transform: uppercase;
+        }
+        .pregunta-destacada {
+            background-color: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #856404;
+            text-transform: uppercase;
+        }
+        .pregunta-destacada h3 {
+            margin: 0;
+            font-size: 2em;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+            .curiosidad {
+                flex-direction: column;
+                text-align: center;
+            }
+            .curiosidad img {
+                margin-bottom: 10px;
+            }
+            main {
+                margin: 10px;
+                padding: 10px;
+            }
+            .ad-banner img {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Anuncio superior (banner estático) -->
+    <div class="ad-banner">
+        <img src="https://via.placeholder.com/728x90/007bff/ffffff?text=Anuncio+Patrocinado+-+Juegos+en+Roblox" alt="Anuncio patrocinado">
+        <small>Anuncio</small>
+    </div>
+
+    <header>
+        <h1>RBLXDatosCuriosos</h1>
+        <p>¡DESCUBRE LO MÁS IMPACTANTE SOBRE TECNOLOGÍA Y VIDEOJUEGOS!</p>
+    </header>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#tecnologia">Tecnología</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <main>
+        <section id="inicio">
+            <h2>¡BIENVENIDO A RBLXDatosCuriosos!</h2>
+            <p>Exploramos datos fascinantes sobre la tecnología en los videojuegos, con un enfoque especial en Roblox, la plataforma que ha revolucionado cómo jugamos y creamos. ¡Prepárate para sorprenderte!</p>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Imagen de Roblox" style="width:100%; max-height:400px; object-fit:cover; border-radius:8px; margin-top:20px;">
+        </section>
+
+        <!-- Anuncio entre secciones (banner lateral o inline) -->
+        <div class="ad-banner">
+            <img src="https://via.placeholder.com/300x250/ff6b6b/ffffff?text=Anuncio+-+Tecnologia+VR" alt="Anuncio de tecnología VR">
+            <small>Anuncio</small>
+        </div>
+
+        <section id="curiosidades">
+            <h2>¡DATOS CURIOSOS QUE TE DEJARÁN BOQUIABIERTOS!</h2>
+            <div class="curiosidad">
+                <img src="https://logos-world.net/wp-content/uploads/2020/09/Roblox-Logo.png" alt="Logo de Roblox">
+                <div>
+                    <h3>Orígenes de Roblox</h3>
+                    <p>Roblox fue fundado en 2004 por David Baszucki y Erik Cassel. Inicialmente llamado "DynaBlocks", evolucionó para convertirse en una plataforma donde millones de usuarios crean y juegan juegos personalizados. ¡UNA REVOLUCIÓN!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1556438064-2d7646166914?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Usuarios jugando Roblox">
+                <div>
+                    <h3>Usuarios Activos</h3>
+                    <p>Roblox tiene más de 200 millones de usuarios activos mensuales, lo que lo convierte en uno de los juegos más populares del mundo. ¡INCLUSO SUPERA A FORTNITE EN ENGAGEMENT!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Juegos en Roblox">
+                <div>
+                    <h3>Juegos Famosos</h3>
+                    <p>Juegos como "Adopt Me!", "Brookhaven" y "Tower of Hell" han sido creados por usuarios y han acumulado miles de millones de visitas. ¡EL PODER DE LA CREACIÓN COMUNITARIA!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Economía virtual">
+                <div>
+                    <h3>Economía Virtual</h3>
+                    <p>Roblox tiene su propia moneda, los Robux, que los usuarios pueden comprar o ganar. En 2023, la economía de Roblox generó ingresos equivalentes a miles de millones de dólares. ¡UNA FORTUNA VIRTUAL!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anuncio en medio de contenido -->
+        <div class="ad-banner">
+            <img src="https://via.placeholder.com/468x60/ffc107/000000?text=Anuncio+-+Cursos+de+Programacion" alt="Anuncio de cursos de programación">
+            <small>Anuncio</small>
+        </div>
+
+        <section id="tecnologia">
+            <h2>¡TECNOLOGÍA EN VIDEOJUEGOS: EL CASO DE ROBLOX!</h2>
+            <p>Roblox no es solo un juego; es una plataforma tecnológica avanzada. ¡Aquí algunos aspectos clave que te sorprenderán!</p>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Motor de juego">
+                <div>
+                    <h3>Motor de Juego Propio</h3>
+                    <p>Roblox utiliza su propio motor de juego, basado en Lua scripting. ¡Permite crear mundos 3D complejos sin conocimientos avanzados!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1592478411213-6153e4ebc696?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="VR en Roblox">
+                <div>
+                    <h3>Soporte para VR y AR</h3>
+                    <p>Roblox integra VR y AR, permitiendo experiencias inmersivas. ¡TECNOLOGÍA DEL FUTURO YA AQUÍ!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="IA en moderación">
+                <div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Emplea IA para moderar contenido y detectar toxicidad. ¡ENTORNO SEGURO PARA TODOS!</p>
+                </div>
+            </div>
+            <div class="curiosidad">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Nube y escalabilidad">
+                <div>
+                    <h3>Escalabilidad en la Nube</h3>
+                    <p>Usa AWS para manejar millones de usuarios. ¡SERVIDORES QUE ESCALAN COMO MAGIA!</p>
+                </div>
+            </div>
+            <div class="pregunta-destacada">
+                <h3>¿SE PUEDE GANAR DINERO CON ROBLOX?</h3>
+                <p>¡SÍ! Los desarrolladores pueden monetizar sus juegos vendiendo items, Robux o a través del programa Developer Exchange (DevEx) para convertir Robux en dinero real. Sin embargo, debes ser mayor de 13 años y cumplir con las reglas de Roblox. ¡Miles lo hacen, pero requiere creatividad y esfuerzo!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Anuncio en footer -->
+    <div class="ad-banner">
+        <img src="https://via.placeholder.com/320x50/28a745/ffffff?text=Anuncio+-+Merchandising+Roblox" alt="Anuncio de merchandising">
+        <small>Anuncio</small>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 RBLXDatosCuriosos. Todos los derechos reservados. ¡Hecho con pasión por la tecnología y los videojuegos!</p>
+    </footer>
+    <script>
+        // Animación para curiosidades al hacer scroll
+        window.addEventListener('scroll', function() {
+            const curiosidades = document.querySelectorAll('.curiosidad');
+            curiosidades.forEach(curiosidad => {
+                const rect = curiosidad.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    curiosidad.style.opacity = '1';
+                    curiosidad.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        // Estilos iniciales
+        document.querySelectorAll('.curiosidad').forEach(curiosidad => {
+            curiosidad.style.opacity = '0';
+            curiosidad.style.transform = 'translateY(20px)';
+            curiosidad.style.transition = 'opacity 0.5s, transform 0.5s';
+        });
+    </script>
+</body>
+</html>
